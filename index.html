@@ -1683,6 +1683,44 @@ body.edit .rv{opacity:1!important;transform:none!important;filter:none!important
 
 .s-qa2 .qa2-c>i{color:#FDD506!important}
 .s-qa2 .qa2-c li::before{content:''!important;display:block!important;background:#FDD506!important}
+
+/* телефон: заголовки, обложка, все раскрывается сразу */
+@media (max-width:640px){
+html .sec .slide .title{font-size:34px!important;line-height:1.12!important;white-space:normal!important}
+html .st-cov .slide{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 14px;align-content:center}
+html .st-cov .qc-txt{grid-column:1/-1;order:-1;max-width:none}
+html .st-cov .qc-h{font-size:46px!important;margin-top:0!important;white-space:normal!important}
+html .st-cov .qc-h .hl{font-size:30px!important;line-height:1.25!important;white-space:normal!important}
+html .st-cov .qm-card{position:relative!important;inset:auto!important;width:auto!important;height:auto!important;padding:0 0 0 12px!important;margin:0!important}
+html .st-cov .qm-card::before{display:none}
+html .st-cov .qm-card{display:block!important;opacity:1!important;transform:none!important}
+html .st-cov .qm-ct b{font-size:40px!important}
+html .st-cov .qm-ct i{display:none!important}
+html .st-cov .qm-card span{font-size:13px!important;line-height:1.3}
+html body:not(.edit) .sec .ns-path ol>li,html .ns-steps .ns-nc.ns-off,html .s-qa2 .q-off{opacity:1!important;transform:none!important}
+html .mx-im{position:relative!important;right:auto!important;top:auto!important;width:150px!important;height:150px!important;margin:0 0 -10px auto!important}
+html .s-qa2 .qa2{grid-template-columns:minmax(0,1fr)!important;gap:16px!important;margin-top:28px!important}
+html .s-qa2 .qa2-c{padding:24px 22px!important;border-radius:22px!important}
+html .s-qa2 .qa2-c i{font-size:36px!important}
+html .s-qa2 .qa2-c b{font-size:22px!important;max-width:64%!important}
+html .s-qa2 .qa2-c p,html .s-qa2 .qa2-c li{font-size:16px!important;line-height:1.4!important}
+html .s-qa2 .qa2-c li{padding-left:22px!important}
+html .s-qa2 .qa2-c li:before{width:8px!important;height:8px!important}
+html .s-qa2 .qa2-im{width:120px!important;height:120px!important;right:8px!important;top:8px!important}
+html .s-qa2 .note{font-size:15px!important;margin-top:20px!important}
+html .ob-wd .dm-r{container-type:inline-size!important;height:auto!important;aspect-ratio:auto!important;margin-top:24px!important}
+html .ob-wd .mid{display:block!important;flex:none!important;height:auto!important;min-height:0!important}
+html .ob-wd .wds{display:flex!important;flex:none!important;flex-direction:column!important;gap:12px!important;height:auto!important;min-height:0!important}
+html .ob-wd .wd{flex:none!important;display:grid!important;grid-template-columns:64px 76px minmax(0,1fr);align-items:center;gap:10px;padding:14px 16px!important;opacity:1!important;transform:none!important;border-radius:18px!important}
+html .ob-wd .wd::after{display:none!important}
+html .ob-wd .wd::before{height:3px!important}
+html .ob-wd .wd>span{position:static!important;text-align:left!important;font-size:22px!important;white-space:normal!important}
+html .ob-wd .wd>span i{font-size:13px!important;margin-top:4px!important}
+html .ob-wd .wd>img{position:static!important;transform:none!important;width:76px!important;top:auto!important;left:auto!important;opacity:1!important;animation:none!important}
+html .ob-wd .wd>p{position:static!important;width:auto!important;margin:0!important;left:auto!important;bottom:auto!important;text-align:left!important;opacity:1!important;transform:none!important}
+html .ob-wd .wd b{font-size:17px!important}
+html .ob-wd .wd small{font-size:14px!important;margin-top:4px!important}
+}
 </style>
 <style id="cov-v3">
 @media (min-width:641px){
