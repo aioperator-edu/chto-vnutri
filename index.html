@@ -1708,6 +1708,16 @@ html .s-qa2 .qa2-c li{padding-left:22px!important}
 html .s-qa2 .qa2-c li:before{width:8px!important;height:8px!important}
 html .s-qa2 .qa2-im{width:120px!important;height:120px!important;right:8px!important;top:8px!important}
 html .s-qa2 .note{font-size:15px!important;margin-top:20px!important}
+html .st-cov .slide{padding-top:300px!important;min-height:0!important;align-content:end!important}
+html .st-cov .st-ppl{inset:0 0 auto 0!important;width:100%!important;height:400px!important;opacity:.6!important}
+html .st-cov .st-ppl img{object-position:50% 12%!important;-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 96%)!important;mask-image:linear-gradient(180deg,#000 50%,transparent 96%)!important}
+html .ns-path figure{height:auto!important}
+html .ns-path figure img{height:auto!important}
+html .ns-new{grid-auto-rows:auto!important}
+html .ns-pc figure{height:240px!important;--fh:240px!important}
+html .ns-cont .ns-pc figure{height:270px!important;--fh:270px!important}
+html .dm.ob-rf .dm-r,html .dm.ob-an .dm-r{aspect-ratio:auto!important;height:auto!important;container-type:inline-size!important}
+html .dm:not(.ob-rf):not(.ob-an):not(.ob-wd) .dm-r{aspect-ratio:3/4.6!important}
 html .ob-wd .dm-r{container-type:inline-size!important;height:auto!important;aspect-ratio:auto!important;margin-top:24px!important}
 html .ob-wd .mid{display:block!important;flex:none!important;height:auto!important;min-height:0!important}
 html .ob-wd .wds{display:flex!important;flex:none!important;flex-direction:column!important;gap:12px!important;height:auto!important;min-height:0!important}
@@ -2461,7 +2471,7 @@ document.addEventListener('scroll',e=>{const t=e.target;if(t.matches&&t.matches(
 const FR=['vercel.app','insync.com.ua','newlevelcoffee.com','oxyen.club','pridesumy.com.ua','aioperator-edu.github.io','audioconvert.ai','lispr.ai','handy.computer','smithery.ai','nanobanana.pro','flowith.io','bentogrids.com','21st.dev','motionsites.ai','netlify.com','blog.google'];
 const LS=Q.menu.flatMap(s=>[{id:s.id,sec:1,s},...s.it.map(i=>({id:i[0],i,s}))]);
 function mount(el){
-  const v0=JSON.parse(el.dataset.v),vw=v0.vw||1160;el.innerHTML='';
+  const v0=JSON.parse(el.dataset.v),vw=matchMedia('(max-width:640px)').matches?Math.min(v0.vw||1160,/^(cab|home|edu)$/.test(v0.k)?900:440):(v0.vw||1160);el.innerHTML='';
   const bar=E('span','bb','<i><\/i><i><\/i><i><\/i><button class="lb" type="button" hidden>← Назад<\/button><span><\/span>'),lv=E('div','lv'),li=E('div','li');
   el.append(bar,lv);lv.append(li);el.contentEditable='false';
   const lb=bar.querySelector('.lb'),cap=bar.querySelector('.bb>span');
